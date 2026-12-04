@@ -11,7 +11,6 @@ LABEL maintainer="thelamer"
 
 # title
 ENV TITLE=FreeCAD \
-    NO_GAMEPAD=true \
     PIXELFLUX_WAYLAND=true
 
 RUN \
@@ -21,7 +20,7 @@ RUN \
     https://raw.githubusercontent.com/linuxserver/docker-templates/master/linuxserver.io/img/freecad-logo.png && \
   echo "**** install packages ****" && \
   DOWNLOAD_URL=$(curl -sX GET "https://api.github.com/repos/FreeCAD/FreeCAD/releases/latest" \
-    | jq -r 'first(.assets[].browser_download_url | select(test("Linux-x86_64-py311.AppImage")))') && \
+    | jq -r 'first(.assets[].browser_download_url | select(test("-Linux-x86_64(-py[0-9]+)?\\.AppImage$")))') && \
   curl -o \
     /tmp/freecad.app -L \
     "${DOWNLOAD_URL}" && \
@@ -31,6 +30,7 @@ RUN \
   mv \
     squashfs-root \
     /opt/freecad && \
+  find /opt/freecad -type d -exec chmod go+rx {} + && \
   echo "**** launcher ****" && \
   echo \
     "#!/bin/bash" \
