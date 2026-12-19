@@ -679,7 +679,7 @@ libuchardet0                       0.0.8-1+b2                            deb
 libudev1                           257.13-1~deb13u1                      deb                           
 libudfread0                        1.1.2-1+b2                            deb                           
 libudisks2-0                       2.10.1-12.1+deb13u2                   deb                           
-libunbound8                        1.26.2-0+deb13u1                      deb                           
+libunbound8                        1.26.3-0+deb13u1                      deb                           
 libunistring5                      1.3-2                                 deb                           
 libutempter0                       1.2.1-4                               deb                           
 libutf8proc3                       2.9.0-1+b2                            deb                           
@@ -775,7 +775,7 @@ locales                            2.41-12+deb13u6                       deb
 lock_api                           0.4.14                                rust-crate                    
 log                                0.4.32                                rust-crate                    
 login                              1:4.16.0-2+really2.41.5-0+deb13u1     deb                           
-login.defs                         1:4.17.4-2+deb13u1                    deb                           
+login.defs                         1:4.17.5-0+deb13u1                    deb                           
 lru                                0.16.4                                rust-crate                    
 lru-slab                           0.1.2                                 rust-crate                    
 lsof                               4.99.4+dfsg-2                         deb                           
@@ -853,7 +853,7 @@ parking                            2.2.1                                 rust-cr
 parking_lot                        0.12.5                                rust-crate                    
 parking_lot_core                   0.9.12                                rust-crate                    
 parted                             3.6-5+deb13u1                         deb                           
-passwd                             1:4.17.4-2+deb13u1                    deb                           
+passwd                             1:4.17.5-0+deb13u1                    deb                           
 path_resolver                      0.2.11                                rust-crate                    
 pbkdf2                             0.12.2                                rust-crate                    
 pci.ids                            0.0~2025.06.09-1                      deb                           
