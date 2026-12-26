@@ -1054,7 +1054,7 @@ stable_deref_trait                 1.2.1                                 rust-cr
 strsim                             0.11.1                                rust-crate                    
 strum                              0.28.0                                rust-crate                    
 subtle                             2.6.1                                 rust-crate                    
-sudo                               1.9.16p2-3+deb13u5                    deb                           
+sudo                               1.9.16p2-3+deb13u9                    deb                           
 superslice                         1.0.0                                 rust-crate                    
 sympy                              1.14.0                                python                        
 syn                                2.0.117                               rust-crate                    
