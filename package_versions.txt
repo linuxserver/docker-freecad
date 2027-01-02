@@ -215,9 +215,9 @@ equivalent                         1.0.2                                 rust-cr
 erased-serde                       0.4.10                                rust-crate                    
 errno                              0.3.14                                rust-crate                    
 event-listener                     5.4.1                                 rust-crate                    
-exim4-base                         4.98.2-1+deb13u7                      deb                           
-exim4-config                       4.98.2-1+deb13u7                      deb                           
-exim4-daemon-light                 4.98.2-1+deb13u7                      deb                           
+exim4-base                         4.98.2-1+deb13u8                      deb                           
+exim4-config                       4.98.2-1+deb13u8                      deb                           
+exim4-daemon-light                 4.98.2-1+deb13u8                      deb                           
 exo-utils                          4.20.0-1                              deb                           
 fancy-regex                        0.18.0                                rust-crate                    
 fastrand                           2.4.1                                 rust-crate                    
